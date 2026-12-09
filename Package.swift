@@ -13,8 +13,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "PersonaWebRtc",
-      url: "https://storage.googleapis.com/sdk.withpersona.com/ios/v2/releases/4.0.2-beta.2/PersonaWebRtc.xcframework.zip",
-      checksum: "999969381fbea16204b27b5739891591a1a28b22414a226377923069fd5b804e"
+      url: "https://github.com/persona-id/inquiry-ios-webrtc/releases/download/4.0.2-RC/PersonaWebRtc.xcframework.zip",
+      checksum: "00996b226fa7c294efd89d22465a0b53077617438f59bf33162de6b36c0dd767"
     )
   ]
 )
