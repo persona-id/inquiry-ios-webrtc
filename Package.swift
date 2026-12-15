@@ -13,7 +13,7 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "PersonaWebRtc",
-      url: "https://github.com/persona-id/inquiry-ios-webrtc/releases/download/4.0.3-RC/PersonaWebRtc.xcframework.zip",
+      url: "https://github.com/persona-id/inquiry-ios-webrtc/releases/download/4.0.3/PersonaWebRtc.xcframework.zip",
       checksum: "89f296ab09b2311d1eae4734888f243418c430b40faa7c029b081f0b3f6e3160"
     )
   ]
